@@ -1,0 +1,17 @@
+# This the configuration for January
+
+#
+
+# Uncomment the following line to enable DHCP
+
+# dhcp
+
+# or the line below to manually setup an IP address and subnet mask
+
+ip 172.29.12.1 172.29.12.254 24
+
+#
+
+
+
+set pcname January

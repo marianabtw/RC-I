@@ -1,0 +1,21 @@
+$TTL 604800
+$ORIGIN horoscope.pt.
+@ 	IN 	SOA 	ns1.horoscope.pt. adm.horoscope.pt. (
+			2 		; Serial
+			604800 		; Refresh
+			86400 		; Retry
+			2419200 	; Expire
+			604800) 	; Negative Cache TTL
+	IN 	NS 	ns1.horoscope.pt.
+ns1 	IN 	A 	203.13.71.114
+@ 	IN 	A 	203.13.71.114
+www 	IN 	A 	203.13.71.114
+siteA 	IN 	A 	203.13.71.114
+Taurus	IN	A	203.13.71.2
+Gemini	IN	A	172.23.13.66
+Leo	IN	A	203.13.71.34
+Virgo	IN	A	172.23.13.2
+Scorpius	IN	A	173.23.13.162
+Pisces	IN	A	203.13.71.66
+Aquarius	IN	A	203.13.71.82
+Capricornus	IN	A	203.13.71.98

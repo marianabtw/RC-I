@@ -1,0 +1,23 @@
+Nov 23 22:08:04.265 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Nov 23 22:08:04.266 HYPERVISOR: Started on IP = localhost, TCP port = 53195.
+Nov 23 22:08:04.464 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 23 22:08:04.464 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-I\projeto\project-files\dynamips 
+Nov 23 22:08:04.466 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-I\projeto\project-files\dynamips
+Nov 23 22:08:04.467 HYPERVISOR: exec_cmd: ethsw create Switch1 
+Nov 23 22:13:00.725 HYPERVISOR: exec_cmd: ethsw rename Switch1 SW6 
+Nov 23 22:13:51.138 HYPERVISOR: exec_cmd: nio create_udp udp-b334f32b-1222-465c-9eac-d441ae0ff12b 20001 127.0.0.1 20000 
+Nov 23 22:13:51.139 HYPERVISOR: exec_cmd: ethsw add_nio SW6 udp-b334f32b-1222-465c-9eac-d441ae0ff12b 
+Nov 23 22:13:51.154 HYPERVISOR: exec_cmd: ethsw set_access_port SW6 udp-b334f32b-1222-465c-9eac-d441ae0ff12b 1 
+Nov 23 22:13:55.861 HYPERVISOR: exec_cmd: nio create_udp udp-85e61842-c90c-4fba-8e07-dc4118e1a897 20003 127.0.0.1 20002 
+Nov 23 22:13:55.862 HYPERVISOR: exec_cmd: ethsw add_nio SW6 udp-85e61842-c90c-4fba-8e07-dc4118e1a897 
+Nov 23 22:13:55.863 HYPERVISOR: exec_cmd: ethsw set_access_port SW6 udp-85e61842-c90c-4fba-8e07-dc4118e1a897 1 
+Nov 23 22:14:00.409 HYPERVISOR: exec_cmd: nio create_udp udp-7b4a3f48-5c43-4aee-b71b-a8a4dfa3397c 20005 127.0.0.1 20004 
+Nov 23 22:14:00.409 HYPERVISOR: exec_cmd: ethsw add_nio SW6 udp-7b4a3f48-5c43-4aee-b71b-a8a4dfa3397c 
+Nov 23 22:14:00.438 HYPERVISOR: exec_cmd: ethsw set_access_port SW6 udp-7b4a3f48-5c43-4aee-b71b-a8a4dfa3397c 1 
+Nov 23 22:14:11.225 HYPERVISOR: exec_cmd: nio create_udp udp-48750420-3828-4ee9-8b3a-b6c4d36441b5 20006 127.0.0.1 20007 
+Nov 23 22:14:11.225 HYPERVISOR: exec_cmd: ethsw add_nio SW6 udp-48750420-3828-4ee9-8b3a-b6c4d36441b5 
+Nov 23 22:14:11.235 HYPERVISOR: exec_cmd: ethsw set_access_port SW6 udp-48750420-3828-4ee9-8b3a-b6c4d36441b5 1 
+Nov 23 22:30:38.261 HYPERVISOR: exec_cmd: ethsw set_access_port SW6 udp-b334f32b-1222-465c-9eac-d441ae0ff12b 2 
+Nov 23 22:30:38.261 HYPERVISOR: exec_cmd: ethsw set_access_port SW6 udp-85e61842-c90c-4fba-8e07-dc4118e1a897 2 
+Nov 23 22:30:38.262 HYPERVISOR: exec_cmd: ethsw set_access_port SW6 udp-7b4a3f48-5c43-4aee-b71b-a8a4dfa3397c 4 
+Nov 23 22:30:38.262 HYPERVISOR: exec_cmd: ethsw set_access_port SW6 udp-48750420-3828-4ee9-8b3a-b6c4d36441b5 1 

@@ -1,0 +1,27 @@
+Nov 23 22:08:05.135 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Nov 23 22:08:05.136 HYPERVISOR: Started on IP = localhost, TCP port = 53201.
+Nov 23 22:08:05.648 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 23 22:08:05.648 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-I\projeto\project-files\dynamips 
+Nov 23 22:08:05.649 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-I\projeto\project-files\dynamips
+Nov 23 22:08:05.649 HYPERVISOR: exec_cmd: ethsw create Switch2 
+Nov 23 22:12:48.727 HYPERVISOR: exec_cmd: ethsw rename Switch2 SW7 
+Nov 23 22:14:19.569 HYPERVISOR: exec_cmd: nio create_udp udp-96cd696f-6557-4b0d-a00b-0a9fe6454506 20011 127.0.0.1 20010 
+Nov 23 22:14:19.570 HYPERVISOR: exec_cmd: ethsw add_nio SW7 udp-96cd696f-6557-4b0d-a00b-0a9fe6454506 
+Nov 23 22:14:19.599 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-96cd696f-6557-4b0d-a00b-0a9fe6454506 1 
+Nov 23 22:14:31.810 HYPERVISOR: exec_cmd: nio create_udp udp-c87143c1-e74c-47bd-b6ca-d39d40fa794e 20012 127.0.0.1 20013 
+Nov 23 22:14:31.810 HYPERVISOR: exec_cmd: ethsw add_nio SW7 udp-c87143c1-e74c-47bd-b6ca-d39d40fa794e 
+Nov 23 22:14:31.823 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-c87143c1-e74c-47bd-b6ca-d39d40fa794e 1 
+Nov 23 22:14:36.963 HYPERVISOR: exec_cmd: nio create_udp udp-7bde2abc-119d-4bc1-95c4-de2afd125b5f 20015 127.0.0.1 20014 
+Nov 23 22:14:36.963 HYPERVISOR: exec_cmd: ethsw add_nio SW7 udp-7bde2abc-119d-4bc1-95c4-de2afd125b5f 
+Nov 23 22:14:36.964 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-7bde2abc-119d-4bc1-95c4-de2afd125b5f 1 
+Nov 23 22:14:39.546 HYPERVISOR: exec_cmd: nio create_udp udp-d1988bbd-29c8-4312-9514-7e5013b7ae95 20017 127.0.0.1 20016 
+Nov 23 22:14:39.547 HYPERVISOR: exec_cmd: ethsw add_nio SW7 udp-d1988bbd-29c8-4312-9514-7e5013b7ae95 
+Nov 23 22:14:39.548 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-d1988bbd-29c8-4312-9514-7e5013b7ae95 1 
+Nov 23 22:14:46.264 HYPERVISOR: exec_cmd: nio create_udp udp-52f9f389-98af-4ab8-bcf2-ca9866b5f687 20018 127.0.0.1 20019 
+Nov 23 22:14:46.265 HYPERVISOR: exec_cmd: ethsw add_nio SW7 udp-52f9f389-98af-4ab8-bcf2-ca9866b5f687 
+Nov 23 22:14:46.266 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-52f9f389-98af-4ab8-bcf2-ca9866b5f687 1 
+Nov 23 22:31:36.617 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-96cd696f-6557-4b0d-a00b-0a9fe6454506 4 
+Nov 23 22:31:36.617 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-c87143c1-e74c-47bd-b6ca-d39d40fa794e 2 
+Nov 23 22:31:36.618 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-7bde2abc-119d-4bc1-95c4-de2afd125b5f 12 
+Nov 23 22:31:36.618 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-d1988bbd-29c8-4312-9514-7e5013b7ae95 4 
+Nov 23 22:31:36.619 HYPERVISOR: exec_cmd: ethsw set_access_port SW7 udp-52f9f389-98af-4ab8-bcf2-ca9866b5f687 1 

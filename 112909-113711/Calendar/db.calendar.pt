@@ -1,0 +1,21 @@
+$TTL	604800
+$ORIGIN	calendar.pt.
+@	IN	SOA	ns1.calendar.pt.	adm.calendar.pt. (
+			2	;	Serial
+			604800	;	Refresh
+			86400	;	Retry
+			2419200	;	Expire
+			604800)	;	Negative Cache TTL
+	IN	NS	ns1.calendar.pt.
+ns1	IN	A	203.109.121.241
+@	IN	A	203.109.121.241
+www	IN	A	203.109.121.241
+siteA	IN	A	203.109.121.241
+January	IN	A	172.29.12.1
+March	IN	A	203.109.121.225
+April	IN	A	172.29.13.1
+June	IN	A	203.109.121.193
+July	IN	A	172.29.13.129
+September	IN	A	203.109.121.129
+October	IN	A	172.29.13.193
+December	IN	A	203.109.121.249

@@ -1,0 +1,27 @@
+Oct 29 09:38:15.369 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Oct 29 09:38:15.371 HYPERVISOR: Started on IP = localhost, TCP port = 49985.
+Oct 29 09:38:15.451 HYPERVISOR: exec_cmd: hypervisor version 
+Oct 29 09:38:15.453 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-I\4\ex1\project-files\dynamips 
+Oct 29 09:38:15.457 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-I\4\ex1\project-files\dynamips
+Oct 29 09:38:15.458 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\maria\OneDrive\Desktop\Uni\2\RC-I\4\ex1\project-files\dynamips\df507a3e-3910-4094-9d72-96438e52807f 
+Oct 29 09:38:15.458 GENERAL: working_dir=C:\Users\maria\OneDrive\Desktop\Uni\2\RC-I\4\ex1\project-files\dynamips\df507a3e-3910-4094-9d72-96438e52807f
+Oct 29 09:38:15.459 HYPERVISOR: exec_cmd: vm create R1 1 c3725 
+Oct 29 09:38:15.461 VM: VM R1 created.
+Oct 29 09:38:15.462 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+Oct 29 09:38:15.462 HYPERVISOR: exec_cmd: c3725 get_mac_addr R1 
+Oct 29 09:38:15.462 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/maria/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.image 
+Oct 29 09:38:15.463 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+Oct 29 09:38:15.464 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+Oct 29 09:38:15.464 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Oct 29 09:38:15.465 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 29 09:38:15.465 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 NM-1FE-TX 
+Oct 29 09:38:15.465 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 29 09:38:15.465 HYPERVISOR: exec_cmd: vm slot_add_binding R1 2 0 NM-1FE-TX 
+Oct 29 09:38:15.582 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/maria/GNS3/images/IOS/c3725-adventerprisek9-mz.124-25d.image 
+Oct 29 09:38:19.427 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 29 09:38:19.427 HYPERVISOR: exec_cmd: vm extract_config R1 
+Oct 29 09:38:19.428 HYPERVISOR: exec_cmd: vm delete R1 
+Oct 29 09:38:19.428 VM: VM R1 destroyed.
+Oct 29 09:38:19.429 HYPERVISOR: exec_cmd: hypervisor stop 
+Oct 29 09:38:19.489 HYPERVISOR: Stopped.
+Oct 29 09:38:19.489 GENERAL: reset done.
